@@ -9,6 +9,6 @@ asd     | asd
 
 ***
 
-Weiter geht's mit der briefing.sqf.
+Weiter geht's mit der scopes.hpp.
 
-[![](http://i.imgur.com/G0ZmvsF.png)](briefing.sqf)
+[![](http://i.imgur.com/G0ZmvsF.png)](scopes.hpp)

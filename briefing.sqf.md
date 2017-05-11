@@ -63,6 +63,6 @@ Erzeugt einen klickbaren Link zu einem Marker. Als Parameter wird hier der Varia
 
 ***
 
-Weiter geht's mit der Virtual Arsenal.
+Jetzt schauen wir uns unser eigenes Init-Skript an.
 
-[![](http://i.imgur.com/G0ZmvsF.png)](loadouts.sqf)
+[![](http://i.imgur.com/G0ZmvsF.png)](userInit.sqf)

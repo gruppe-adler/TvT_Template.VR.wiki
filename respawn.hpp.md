@@ -1,5 +1,8 @@
 In *USERSCRIPTS\respawn.hpp* werden die Respawneinstellungen festgelegt.
 
+## Wave Respawn
+Hier werden die Wave Respawn Einstellungen festgelegt. Alle Zeitwerte in Sekunden.
+
 Eintrag                  | Erklärung
 -------------------------|------------------------------------------------------------------------------------------------------------------------------
 waveRespawnEnabled       | Schaltet Wave Respawn ein oder aus. Wenn ausgeschaltet können die folgenden Waverespawn Einstellungen ignoriert werden. (1/0)
@@ -16,9 +19,15 @@ waverespawntimePlayer    | Zeit, die ein Spieler warten muss, bevor er der Welle
 waverespawntimeBlu       | Wellenrespawnzeit für Blufor
 waverespawntimeOpf       | Wellenrespawnzeit für Opfor
 waverespawntimeInd       | Wellenrespawnzeit für Independent
-respawntimeBlu           | Normale Respawnzeit für Blufor (wenn Waverespawn deaktiviert)
-respawntimeOpf           | Normale Respawnzeit für Opfor (wenn Waverespawn deaktiviert)
-respawntimeInd           | Normale Respawnzeit für Independent (wenn Waverespawn deaktiviert)
+
+## Normaler Respawn
+Die Einstellungen für den normalen Respawn greifen nur, wenn der Wave Respawn ausgeschaltet ist. Werte in Sekunden. Für Permadeath einen Wert größer oder gleich 9999 eingeben.
+
+Eintrag                  | Erklärung
+-------------------------|------------------------------------------------------------------------------------------------------------------------------
+respawntimeBlu           | Normale Respawnzeit für Blufor
+respawntimeOpf           | Normale Respawnzeit für Opfor
+respawntimeInd           | Normale Respawnzeit für Independent
 
 ***
 
