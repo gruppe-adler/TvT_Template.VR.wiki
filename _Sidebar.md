@@ -7,6 +7,10 @@ Gruppe Adler TvT Template
 * [[Updates]]
 * [[Texteditor]]
 
+### Features
+* [[Missionsparameter]]
+* [[grad-fortifications]]
+
 ### Anleitung
 * [[Installation]]
 * [[mission.hpp]]
