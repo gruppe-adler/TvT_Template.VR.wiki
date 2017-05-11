@@ -8,6 +8,13 @@ Eintrag              | Erklärung
 canTakeEnemyRadios   | Legt fest ob Spieler feindliche Funkgeräte aufnehmen können. Erlaubt sind alle Funkgeräte, die im Startloadout enthalten sind. (0/1)
 canUseMarksmanScopes | Legt fest ob Spieler vergrößernde Visiere auf ihrer Waffe montieren können (siehe [[scopes.hpp]]). (0/1)
 
+**Beispiel:**
+
+```sqf
+canTakeEnemyRadios = 0;
+canUseMarksmanScopes = 1;
+```
+
 ## Loadouts
 Hier werden Loadouts für die drei Seiten festgelegt. Alle verfügbaren Loadouts sind [hier](https://github.com/gruppe-adler/grad-factions-tvt#grad-factions-tvt) nachzulesen.
 
