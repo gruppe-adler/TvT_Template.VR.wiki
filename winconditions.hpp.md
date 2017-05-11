@@ -8,6 +8,8 @@ winners       | Array - Alle Parteien, die als Sieger gelten, wenn diese Siegbed
 winText       | String - Text, der am Ende der Mission bei allen Spielern angezeigt wird.
 winTextParams | Array - Code oder Variablen, die dem winText übergeben werden. Variablen müssen lokal zu allen Clients sein.
 
+## vorhandene Siegbedingungen
+
 Versuchen wir diese Datei anhand der beiden vorhandenen Siegbedingungen zu verstehen:
 
 ```sqf
@@ -29,6 +31,8 @@ class opforeliminated {
 ```
 
 Die Siegbedingung `bluforeliminated` überprüft also alle 5 Sekunden, ob die Anzahl der lebenden, spielbaren Blufor Einheiten gleich 0 ist. Sobald diese Bedingung erfüllt ist wird bei allen Spielern der Siegtext angezeigt. An Stelle des "%1" wird dabei der erste winText-Parameter geschrieben, nämlich die vergangene Missionszeit in Sekunden geteilt durch 60 und das ganze gerundet. Die Mission wird beendet. Bei allen Blufor Spielern wird "Mission Failed", bei allen Opfor und Independent Spielern wird "Mission Completed" angezeigt.
+
+## eigene Siegbedingungen
 
 Die vorhandenen Siegbedingungen können wir ohne Probleme löschen. Nach dem gleichen Muster können wir weitere Siegbedingungen definieren.
 
