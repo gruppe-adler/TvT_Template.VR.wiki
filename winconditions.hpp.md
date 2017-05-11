@@ -34,7 +34,7 @@ Die Siegbedingung `bluforeliminated` überprüft also alle 5 Sekunden, ob die An
 
 ## eigene Siegbedingungen
 
-Die vorhandenen Siegbedingungen können wir ohne Probleme löschen. Nach dem gleichen Muster können wir weitere Siegbedingungen definieren.
+Die vorhandenen Siegbedingungen können wir ohne Probleme löschen. Nach dem gleichen Muster können wir weitere Siegbedingungen definieren. Der Klassenname (im Beispiel "civsKilledOpf") ist dabei egal.
 
 **Beispiel:**  
 Alle 60 Sekunden wollen wir überprüfen, ob Opfor zu viele Zivilisten getötet hat. Die Anzahl der getöteten Zivilisten speichern wir über ein eigenes Skript in der Variablen `meineMission_civsKilledOpf`. Im abschließenden Text wird angezeigt wie lange die Mission in Minuten lief und wie viele Zivilisten Opfor getötet hat. Blufor gewinnt.
