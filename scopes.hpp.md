@@ -5,6 +5,7 @@ Diese Einstellungen haben keinen Effekt, wenn wir in der [[missionsettings.hpp]]
 Wir tragen hier die Klassennamen aller Waffen ein, auf denen vergrößernde Visiere montiert werden dürfen.
 
 **Beispiel:**
+Nur auf der russischen T-5000 und auf der amerikanischen M24 dürfen Zielfernrohre benutz werden.
 
 ```sqf
 rhs_weap_t5000 = 1;
