@@ -7,6 +7,15 @@ onLoadName    | Der Name der Mission. Wird im Ladebildschirm und bei Missionssta
 onLoadMission | Beschreibung der Mission. Wird im Ladebildschirm unter dem Ladebild angezeigt.
 loadScreen    | Dateipfad zum Ladebild, das im Ladebildschirm angezeigt wird.
 
+**Beispiel:**
+
+```sqf
+author = "Max Mustermann für Gruppe Adler";
+onLoadName = "Max TvT Mission";
+onLoadMission = "Das hier ist meine erste TvT Mission";
+loadScreen = "data\loadpic.paa";
+```
+
 ***
 
 Weiter geht's mit der missionsettings.hpp.
