@@ -20,6 +20,15 @@ waverespawntimeBlu       | Wellenrespawnzeit für Blufor
 waverespawntimeOpf       | Wellenrespawnzeit für Opfor
 waverespawntimeInd       | Wellenrespawnzeit für Independent
 
+**Beispiel:**
+
+```sqf
+waveRespawnEnabled = 1;
+bluforWaveSize = -1;
+opforWaveSize = 2;
+[...]
+```
+
 ## Normaler Respawn
 Die Einstellungen für den normalen Respawn greifen nur, wenn der Wave Respawn ausgeschaltet ist. Werte in Sekunden. Für Permadeath einen Wert größer oder gleich 9999 eingeben.
 
@@ -28,6 +37,14 @@ Eintrag                  | Erklärung
 respawntimeBlu           | Normale Respawnzeit für Blufor
 respawntimeOpf           | Normale Respawnzeit für Opfor
 respawntimeInd           | Normale Respawnzeit für Independent
+
+**Beispiel:**
+Blufor hat Permadeath, bei Opfor respawnt jeder Spieler einzelnd 10 Sekunden nach seinem Tod.
+
+```sqf
+respawnTimeBlu = 9999;
+respawnTimeOpf = 10;
+```
 
 ***
 
