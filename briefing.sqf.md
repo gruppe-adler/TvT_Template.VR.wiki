@@ -63,6 +63,6 @@ Erzeugt einen klickbaren Link zu einem Marker. Als Parameter wird hier der Varia
 
 ***
 
-Weiter geht's mit der Virtual Arsenal.
+Weiter geht's mit der loadouts.hpp.
 
-[![](http://i.imgur.com/G0ZmvsF.png)](loadouts.sqf)
+[![](http://i.imgur.com/G0ZmvsF.png)](loadouts.hpp)
