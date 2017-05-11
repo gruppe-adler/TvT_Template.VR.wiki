@@ -53,6 +53,6 @@ class civsKilledOpf {
 
 ***
 
-Weiter geht's mit der scopes.hpp.
+Weiter geht's mit der scopeWeapons.hpp.
 
-[![](http://i.imgur.com/G0ZmvsF.png)](scopes.hpp)
+[![](http://i.imgur.com/G0ZmvsF.png)](scopeWeapons.hpp)

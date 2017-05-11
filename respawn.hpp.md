@@ -38,7 +38,7 @@ respawntimeBlu           | Normale Respawnzeit für Blufor
 respawntimeOpf           | Normale Respawnzeit für Opfor
 respawntimeInd           | Normale Respawnzeit für Independent
 
-**Beispiel:**
+**Beispiel:**  
 Blufor hat Permadeath, bei Opfor respawnt jeder Spieler einzelnd 10 Sekunden nach seinem Tod.
 
 ```sqf

@@ -1,6 +1,6 @@
-In *USERSCRIPTS\scopes.hpp* werden Waffen festgelegt, die vergrößernde Visiere benutzen dürfen.
+In *USERSCRIPTS\scopeWeapons.hpp* werden Waffen festgelegt, die vergrößernde Visiere benutzen dürfen.
 
-Diese Einstellungen haben keinen Effekt, wenn wir in der [[missionsettings.hpp]] den Eintrag `canUseMarksmanScopes` auf 1 gesetzt haben.  
+Diese Einstellungen haben keinen Effekt, wenn wir in der [[missionsettings.hpp]] den Eintrag `canUseScopes` auf 1 gesetzt haben.  
 
 Wir tragen hier die Klassennamen aller Waffen ein, auf denen vergrößernde Visiere montiert werden dürfen.
 

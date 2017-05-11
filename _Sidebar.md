@@ -13,7 +13,7 @@ Gruppe Adler TvT Template
 * [[missionsettings.hpp]]
 * [[respawn.hpp]]
 * [[winconditions.hpp]]
-* [[scopes.hpp]]
+* [[scopeWeapons.hpp]]
 * [[userloadouts.hpp]]
 * [[briefing.sqf]]
 * [[userInit.sqf]]
