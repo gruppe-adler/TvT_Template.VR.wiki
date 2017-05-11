@@ -1,6 +1,6 @@
-GRAD Fortifications ist im TvT Template vorinstalliert. Die komplette Dokumentation gibt es dazu in englischer Sprache im [grad-fortifications Wiki](https://github.com/gruppe-adler/grad-fortifications/wiki).
+GRAD Fortifications ist im TvT Template vorinstalliert.
 
-Eine kurze Übersicht über die wichtigsten Funktionen:
+Eine kurze Übersicht über die wichtigsten Funktionen gibt es hier. Die komplette Dokumentation gibt es in englischer Sprache im [grad-fortifications Wiki](https://github.com/gruppe-adler/grad-fortifications/wiki).
 
 ## Einheit / Objekt Fortification hinzufügen
 Um einem Spieler eine Fortification zu geben, oder eine Fortification in einen Container (z.B. Fahrzeug, Kiste, etc.) zu legen benutzen wir `grad_fortifications_fnc_addFort`. Wir brauchen den Klassennamen der Fortification. Den finden beispielsweise heraus, indem wir das gewünschte Objekt in Eden platzieren, es dann rechtsklicken und *Log >> Log Classes to Cliboard* auswählen. Der Klassenname befindet sich jetzt in der Zwischenablage.
