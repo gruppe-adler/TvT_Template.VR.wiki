@@ -4,7 +4,6 @@ Gruppe Adler TvT Template
 ===============
 
 * [[Home]]
-* [[Features]]
 * [[Updates]]
 * [[Texteditor]]
 * [[eigene Loadouts]]
@@ -16,3 +15,8 @@ Gruppe Adler TvT Template
 * [[respawn.hpp]]
 * [[winconditions.hpp]]
 * [[briefing.sqf]]
+* [[loadouts.hpp]]
+* [[scopes.hpp]]
+* [[userloadouts.hpp]]
+* [[userInit.sqf]]
+* [[userFunctions.hpp]]
