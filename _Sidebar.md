@@ -6,9 +6,8 @@ Gruppe Adler TvT Template
 * [[Home]]
 * [[Updates]]
 * [[Texteditor]]
-* [[eigene Loadouts]]
 
-### [[Anleitung]]
+### Anleitung
 * [[Installation]]
 * [[mission.hpp]]
 * [[missionsettings.hpp]]
