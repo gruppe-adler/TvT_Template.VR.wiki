@@ -1,0 +1,27 @@
+In *USERSCRIPTS\respawn.hpp* werden die Respawneinstellungen festgelegt.
+
+Eintrag                  | Erklärung
+-------------------------|------------------------------------------------------------------------------------------------------------------------------
+waveRespawnEnabled       | Schaltet Wave Respawn ein oder aus. Wenn ausgeschaltet können die folgenden Waverespawn Einstellungen ignoriert werden. (1/0)
+bluforWaveSize           | Wellengröße für Blufor. -1 bedeutet automatische Größe abhängig von der Anzahl der Blufor Spieler.
+opforWaveSize            | Wellengröße für Opfor. -1 bedeutet automatische Größe abhängig von der Anzahl der Opfor Spieler.
+indepWaveSize            | Wellengröße für Independent. -1 bedeutet automatische Größe abhängig von der Anzahl der Independent Spieler.
+bluforWaveLifes          | Legt fest wie oft ein einzelner Blufor Spieler respawnen kann.
+opforWaveLifes           | Legt fest wie oft ein einzelner Opfor Spieler respawnen kann.
+indepWaveLifes           | Legt fest wie oft ein einzelner Independent Spieler respawnen kann.
+bluforInterruptCondition | Skriptbedingung, die den Blufor Respawn deaktiviert
+opforInterruptCondition  | Skriptbedingung, die den Opfor Respawn deaktiviert
+indepInterruptCondition  | Skriptbedingung, die den Independent Respawn deaktiviert
+waverespawntimePlayer    | Zeit, die ein Spieler warten muss, bevor er der Welle hinzugefügt wird
+waverespawntimeBlu       | Wellenrespawnzeit für Blufor
+waverespawntimeOpf       | Wellenrespawnzeit für Opfor
+waverespawntimeInd       | Wellenrespawnzeit für Independent
+respawntimeBlu           | Normale Respawnzeit für Blufor (wenn Waverespawn deaktiviert)
+respawntimeOpf           | Normale Respawnzeit für Opfor (wenn Waverespawn deaktiviert)
+respawntimeInd           | Normale Respawnzeit für Independent (wenn Waverespawn deaktiviert)
+
+***
+
+Weiter geht's mit der winconditions.hpp.
+
+[![](http://i.imgur.com/G0ZmvsF.png)](winconditions.hpp)
