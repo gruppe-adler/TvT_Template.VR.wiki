@@ -1,6 +1,7 @@
 In *USERSCRIPTS\missionsettings.hpp* sind die allgemeinen Missionseinstellungen definiert.
 
 ## Allgemein
+Allgemeine Einstellungen der Mission.
 
 Eintrag              | Erklärung
 ---------------------|-------------------------------------------------------------------------------------------------------------------------------------
@@ -8,13 +9,20 @@ canTakeEnemyRadios   | Legt fest ob Spieler feindliche Funkgeräte aufnehmen kö
 canUseMarksmanScopes | Legt fest ob Spieler vergrößernde Visiere auf ihrer Waffe montieren können (siehe [[scopes.hpp]]). (0/1)
 
 ## Loadouts
-Hier werden Loadouts für die drei Seiten festgelegt. Beispiel: `loadoutFactionBlu = "ger_heer_w"`. Alle verfügbaren Loadouts sind [hier](https://github.com/gruppe-adler/grad-factions-tvt#grad-factions-tvt) nachzulesen.
+Hier werden Loadouts für die drei Seiten festgelegt. Alle verfügbaren Loadouts sind [hier](https://github.com/gruppe-adler/grad-factions-tvt#grad-factions-tvt) nachzulesen.
 
 Eintrag              | Erklärung
 ---------------------|-------------------------------------------------------------------------------------------------------------------------------------
 loadoutFactionBlu    | Partei, dessen Standardloadout die Bluforspieler bekommen
 loadoutFactionOpf    | Partei, dessen Standardloadout die Opforspieler bekommen
 loadoutFactionInd    | Partei, dessen Standardloadout die Independentspieler bekommen
+
+**Beispiel:**
+
+```sqf
+loadoutFactionBlu = "ger_heer_w";
+loadoutFactionOpf = "rus_msv_w";
+```
 
 Danach folgen vier zusätzliche Einstellungen, die etwas anders zu benutzen sind.
 
@@ -25,7 +33,9 @@ GUNLIGHTS            | Wenn Spieler Waffenlampen erhalten sollen, Kommentarzeich
 LASERS               | Wenn Spieler Waffenlaser erhalten sollen, Kommentarzeichen (//) entfernen
 SUPPRESSORS          | Wenn Spieler Schalldämpfer erhalten sollen, Kommentarzeichen (//) entfernen
 
-Wenn die Loadouts beispielsweise Nightvision und Schalldämpfer enthalten sollen, entfernen wir bei den beiden Einträgen die Kommentarzeichen:
+Wenn die Loadouts beispielsweise Nightvision und Schalldämpfer enthalten sollen, entfernen wir bei den beiden Einträgen die Kommentarzeichen.
+
+**Beispiel:**
 
 ```sqf
 #define NIGHTVISION
