@@ -1,4 +1,4 @@
-In *USERSCRIPTS\mission.hpp* sind die allgemeinen Missionsinfos definiert. Diese Datei ist direkt in der `description.ext` included - fortgeschrittene Nutzer können hier also eigene Configs einbinden.
+In *USERSCRIPTS\mission.hpp* sind die allgemeinen Missionsinfos definiert. Diese Datei ist direkt in der `description.ext` inkludiert - fortgeschrittene Nutzer können hier also eigene Configs einbinden.
 
 Eintrag       | Erklärung
 --------------|-------------------------------------------------------------------------------
