@@ -10,6 +10,7 @@ Gruppe Adler TvT Template
 ### Features
 * [[Missionsparameter]]
 * [[grad-fortifications]]
+* [[grad-listBuymenu]]
 
 ### Anleitung
 * [[Installation]]

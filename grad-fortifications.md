@@ -37,10 +37,12 @@ Die Funktion hat globalen Effekt.
 Für die ersten 5 Minuten bei Spielstart sollen alle Spieler schnell bauen können. Danach nicht mehr:
 
 ```sqf
-// init.sqf
+// userInit.sqf
 if (isServer) then {
-    {[_x,0.01] call grad_fortifications_fnc_setBuildTimeFactor} forEach playableUnits;
-    sleep 300;
-    {[_x,1] call grad_fortifications_fnc_setBuildTimeFactor} forEach playableUnits;
+    [] spawn {
+        {[_x,0.01] call grad_fortifications_fnc_setBuildTimeFactor} forEach playableUnits;
+        sleep 300;
+        {[_x,1] call grad_fortifications_fnc_setBuildTimeFactor} forEach playableUnits;
+    };
 };
 ```
