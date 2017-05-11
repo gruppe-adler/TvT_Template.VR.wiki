@@ -2,7 +2,9 @@ In *USERSCRIPTS\scopes.hpp* werden Waffen festgelegt, die vergrößernde Visiere
 
 Diese Einstellungen haben keinen Effekt, wenn wir in der [[missionsettings.hpp]] den Eintrag `canUseMarksmanScopes` auf 1 gesetzt haben.  
 
-Wir tragen hier die Klassennamen aller Waffen ein, auf denen vergrößernde Visiere montiert werden dürfen. Beispiel:
+Wir tragen hier die Klassennamen aller Waffen ein, auf denen vergrößernde Visiere montiert werden dürfen.
+
+**Beispiel:**
 
 ```sqf
 rhs_weap_t5000 = 1;
