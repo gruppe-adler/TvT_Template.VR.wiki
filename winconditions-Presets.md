@@ -18,26 +18,6 @@ preset = "ELIMINATION";
 presetParams[] = {"EAST","INDEPENDENT"};
 ```
 
-## CONTROL
-Das Control Preset löst aus, sobald die angegebene Seite für die angegebene Zeit am Stück die angegebene Zone kontrolliert. Für dieses Preset definieren wir zunächste die Zone mit einem Trigger. Dem Trigger geben wir einen Variablennamen (bspw. "AREA1") und setzen den Haken bei *Server Only*.
-
-Parameter | Erklärung
-----------|---------------------------------------------------------------------------
-0         | Variablenname des Triggers, der die Zone definiert.
-1         | Seite, die die Zone einnehmen muss. (WEST / EAST / INDEPENDENT)
-2         | optional - Zeit in Sekunden, die die angegebene Seite die angegebene Zone halten muss. Default: 0
-
-
-**Beispiel:**  
-BLUFOR muss die Zone "AREA1" für 30 Sekunden kontrollieren.
-
-```sqf
-preset = "CONTROL";
-presetParams[] = {"AREA1","WEST",30};
-```
-
-![](http://i.imgur.com/cuCbQD0.jpg)
-
 ## TIMEOUT
 Das Timeout Preset löst aus, nachdem eine feste Zeit abgelaufen ist. Dieses Preset ist zum Beispiel nützlich, um in einem Verteidigungsszenario den Verteidiger nach einer bestimmten Zeit zum Sieger zu erklären. Das Preset unterstützt außerdem eine zweite, optionale Bedingung, die zusätzlich zur abgelaufenen Zeit erfüllt sein muss.
 
@@ -61,6 +41,44 @@ Das Spiel endet nach einer halben Stunde, egal was ist.
 preset = "TIMEOUT";
 presetParams[] = {1800};
 ```
+
+## DESTROY
+Das Destroy Preset löst aus, wenn alle Objekte / Einheiten, die in den `presetParams` übergeben wurden, zerstört oder tot sind.
+
+Parameter | Erklärung
+----------|----------------------------------------------------------
+0         | Objekt oder Einheit, die zerstört werden muss.
+1         | optional - Objekt oder Einheit, die zerstört werden muss.
+2         | optional - Objekt oder Einheit, die zerstört werden muss.
+...       | ...
+
+**Beispiel:**  
+Das Spiel endet, wenn die Soldaten `soldier1`und `soldier2` getötet wurden.
+
+```sqf
+preset = "DESTROY";
+presetParams[] = {"soldier1","soldier2"};
+```
+
+## CONTROL
+Das Control Preset löst aus, sobald die angegebene Seite für die angegebene Zeit am Stück die angegebene Zone kontrolliert. Für dieses Preset definieren wir zunächste die Zone mit einem Trigger. Dem Trigger geben wir einen Variablennamen (bspw. "AREA1") und setzen den Haken bei *Server Only*.
+
+Parameter | Erklärung
+----------|---------------------------------------------------------------------------
+0         | Variablenname des Triggers, der die Zone definiert.
+1         | Seite, die die Zone einnehmen muss. (WEST / EAST / INDEPENDENT)
+2         | optional - Zeit in Sekunden, die die angegebene Seite die angegebene Zone halten muss. Default: 0
+
+
+**Beispiel:**  
+BLUFOR muss die Zone "AREA1" für 30 Sekunden kontrollieren.
+
+```sqf
+preset = "CONTROL";
+presetParams[] = {"AREA1","WEST",30};
+```
+
+![](http://i.imgur.com/cuCbQD0.jpg)
 
 ***
 
