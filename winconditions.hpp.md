@@ -31,7 +31,7 @@ Die Siegbedingung `bluforeliminated` startet also das Preset "ELIMINATION" mit d
 
 ## eigene Siegbedingungen
 
-Nach dem gleichen Muster können wir weitere Siegbedingungen definieren. Der Klassenname (im Beispiel "civsKilledOpf") ist dabei egal.
+Nach dem gleichen Muster können wir weitere Siegbedingungen definieren. Der Klassenname (im Beispiel "bluforeliminated") ist dabei egal.
 
 **Beispiel:**  
 Statt eines Presets möchten wir eine eigene `condition` benutzen. Alle 60 Sekunden wollen wir überprüfen, ob Opfor zu viele Zivilisten getötet hat. Die Anzahl der getöteten Zivilisten speichern wir über ein eigenes Skript in der Variablen `meineMission_civsKilledOpf`. Im abschließenden Text wird angezeigt wie lange die Mission in Minuten lief und wie viele Zivilisten Opfor getötet hat. Blufor gewinnt.
