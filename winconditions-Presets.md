@@ -19,11 +19,11 @@ presetParams[] = {"EAST","INDEPENDENT"};
 ```
 
 ## CONTROL
-Das Control Preset löst aus, sobald die angegebene Seite für die angegebene Zeit am Stück die angegebene Zone kontrolliert. Für dieses Preset definieren wir zunächste die Zone mit einem Trigger. Dem Trigger geben wir einen Variabelnamen (bspw. "AREA1") und setzen den Haken bei *Server Only*.
+Das Control Preset löst aus, sobald die angegebene Seite für die angegebene Zeit am Stück die angegebene Zone kontrolliert. Für dieses Preset definieren wir zunächste die Zone mit einem Trigger. Dem Trigger geben wir einen Variablennamen (bspw. "AREA1") und setzen den Haken bei *Server Only*.
 
 Parameter | Erklärung
 ----------|---------------------------------------------------------------------------
-0         | Variabelname des Triggers, der die Zone definiert.
+0         | Variablenname des Triggers, der die Zone definiert.
 1         | Seite, die die Zone einnehmen muss. (WEST / EAST / INDEPENDENT)
 2         | Zeit in Sekunden, die die angegebene Seite die angegebene Zone halten muss.
 
@@ -35,6 +35,8 @@ BLUFOR muss die Zone "AREA1" für 30 Sekunden kontrollieren.
 preset = "CONTROL";
 presetParams[] = {"AREA1","WEST",30};
 ```
+
+![](http://i.imgur.com/cuCbQD0.jpg)
 
 ***
 
