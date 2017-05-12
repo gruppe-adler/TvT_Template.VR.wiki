@@ -25,7 +25,7 @@ Parameter | Erklärung
 ----------|---------------------------------------------------------------------------
 0         | Variablenname des Triggers, der die Zone definiert.
 1         | Seite, die die Zone einnehmen muss. (WEST / EAST / INDEPENDENT)
-2         | Zeit in Sekunden, die die angegebene Seite die angegebene Zone halten muss.
+2         | optional - Zeit in Sekunden, die die angegebene Seite die angegebene Zone halten muss. Default: 0
 
 
 **Beispiel:**  
@@ -37,6 +37,30 @@ presetParams[] = {"AREA1","WEST",30};
 ```
 
 ![](http://i.imgur.com/cuCbQD0.jpg)
+
+## TIMEOUT
+Das Timeout Preset löst aus, nachdem eine feste Zeit abgelaufen ist. Dieses Preset ist zum Beispiel nützlich, um in einem Verteidigungsszenario den Verteidiger nach einer bestimmten Zeit zum Sieger zu erklären. Das Preset unterstützt außerdem eine zweite, optionale Bedingung, die zusätzlich zur abgelaufenen Zeit erfüllt sein muss.
+
+Parameter | Erklärung
+----------|---------------------------------
+0         | Zeit in Sekunden
+1         | optional - Zusätzliche Bedingung
+
+**Beispiel 1:**  
+Das Spiel dauert eine halbe Stunde und wartet am Ende darauf, dass keine Bluforeinheiten mehr in der Zone "AREA1" sind.
+
+```sqf
+preset = "TIMEOUT";
+presetParams[] = {1800,"{side _x == WEST && {_x inArea 'AREA1'}} count playableUnits"};
+```
+
+**Beispiel 2:**  
+Das Spiel endet nach einer halben Stunde, egal was ist.
+
+```sqf
+preset = "TIMEOUT";
+presetParams[] = {1800};
+```
 
 ***
 
