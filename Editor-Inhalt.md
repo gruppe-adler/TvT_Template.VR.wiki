@@ -10,3 +10,9 @@ Die Spielereinheiten, auf der Karte unten rechts, bestehen aus je drei Gruppen u
 
 ## Respawn Positionen
 Die Respawnpositionen, auf der Karte unten mittig, markieren die Positionen, an denen die Spieler der vier Seiten respawnen. Selbst wenn kein Respawn in der Mission erlaubt ist, sind diese Positionen wichtig, da sie außerdem die Einstiegspunkte für alle Join-In-Progress (JIP) Spieler sind. Sie können frei verschoben werden.
+
+***
+
+Schauen wir uns jetzt an, wie man die Spielzone einschränkt.
+
+[![](http://i.imgur.com/G0ZmvsF.png)](Spielzone-einschraenken)

@@ -23,6 +23,6 @@ Jetzt doppelklicken wir die Area Entity und füllen das Init-Feld mit den gewün
 Diese Funktion dunkelt den kompletten Rest der Karte ab, sodass der Fokus nur auf der Spielzone liegt. Die Spieler können die Spielzone allerdings verlassen.
 
 **grad_common_fnc_restrictZone**  
-Diese Funktion erzwingt, dass sich die Spieler nur in der Spielzone bewegen. Sobald ein Spieler die Zone verlässt bekommt er eine Nachricht in der Mitte des Bildschirms, die ihn auffordert sich wieder zurückzubegeben. Spieler in Luftfahrzeugen haben dabei 30 Sekunden Zeit, Spieler zu Fuß oder in allen anderen Fahrzeugen nur 12.
+Diese Funktion erzwingt, dass sich die Spieler nur in der Spielzone bewegen. Sobald ein Spieler die Zone verlässt bekommt er eine Nachricht in der Mitte des Bildschirms, die ihn auffordert sich wieder zurückzubegeben. Spieler in Luftfahrzeugen haben dabei 40 Sekunden Zeit, Spieler zu Fuß oder in allen anderen Fahrzeugen nur 12.
 
 ![](http://i.imgur.com/6m3PNp4.png)
