@@ -18,6 +18,7 @@ TvT Template
 * [[missionsettings.hpp]]
 * [[respawn.hpp]]
 * [[winconditions.hpp]]
+* [[winconditions Presets|winconditions-Presets]]
 * [[scopeWeapons.hpp]]
 * [[userloadouts.hpp]]
 * [[briefing.sqf]]
