@@ -7,4 +7,5 @@ userSounds.hpp         | Ist in CfgSounds inkludiert.
 userTitles.hpp         | Ist in RscTitles inkludiert.
 userParams.hpp         | Ist in missionConfigFile >> "Params" inkludiert.
 userBuyables.hpp       | Ist in CfgGradBuymenu inkludiert. Kann benutzt werden um eigene Kaufmenü Sortimente zu definieren. Siehe [grad-listBuymenu](https://github.com/gruppe-adler/grad-listBuymenu/wiki)
-userFortifications.hpp | Ist in CfgGradFortifications inkludiert. Kann benutzt werden um Fortifications zu konfigurieren (optional). SIehe [grad-fortifications](https://github.com/gruppe-adler/grad-fortifications/wiki)
+userFortifications.hpp | Ist in CfgGradFortifications inkludiert. Kann benutzt werden um Fortifications zu konfigurieren (optional). Siehe [grad-fortifications](https://github.com/gruppe-adler/grad-fortifications/wiki)
+userNotifications.hpp  | Ist in CfgNotifications inkludiert.

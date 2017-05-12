@@ -12,7 +12,7 @@ TvT Template
 * [[grad-fortifications]]
 * [[grad-listBuymenu]]
 
-### Anleitung
+### Konfiguration
 * [[Installation]]
 * [[mission.hpp]]
 * [[missionsettings.hpp]]
@@ -25,3 +25,7 @@ TvT Template
 * [[userInit.sqf]]
 * [[userCivs.hpp]]
 * [[weitere Konfigdateien|weitere-Konfigdateien]]
+
+### Editor
+* [[Inhalt|Editor-Inhalt]]
+* [[Spielzone einschränken|Spielzone-einschraenken]]
