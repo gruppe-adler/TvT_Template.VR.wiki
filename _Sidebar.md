@@ -22,4 +22,5 @@ TvT Template
 * [[userloadouts.hpp]]
 * [[briefing.sqf]]
 * [[userInit.sqf]]
+* [[userCivs.hpp]]
 * [[weitere Konfigdateien|weitere-Konfigdateien]]

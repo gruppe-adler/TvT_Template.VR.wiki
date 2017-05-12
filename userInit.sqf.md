@@ -20,6 +20,6 @@ if (hasInterface) then {
 
 ***
 
-Als letztes schauen wir uns noch die übrigen Konfigdateien an.
+Schauen wir uns jetzt die userCivs.hpp an.
 
-[![](http://i.imgur.com/G0ZmvsF.png)](weitere-Konfigdateien)
+[![](http://i.imgur.com/G0ZmvsF.png)](userCivs.hpp)
