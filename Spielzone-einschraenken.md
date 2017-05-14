@@ -1,4 +1,4 @@
-Im TvT-Template sind zwei Funktionen enthalten, mit denen die Spielzone eingeschränkt werden kann. Mit einem eingeschränkten Spielfeld ist der Verlauf der Mission vorhersagbarer und große Flankenmanöver werden verhindert.
+Im TvT-Template sind zwei Funktionen enthalten, mit denen die Spielzone eingeschränkt werden kann. Mit einem eingeschränkten Spielfeld ist der Verlauf der Mission besser vorherzusagen und große Flankenmanöver werden verhindert.
 
 
 ## Trigger erstellen
