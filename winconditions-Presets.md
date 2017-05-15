@@ -14,8 +14,17 @@ Parameter | Erklärung
 Missionsende, wenn OPFOR und INDEPENDENT ausgeschaltet sind.
 
 ```sqf
-preset = "ELIMINATION";
-presetParams[] = {"EAST","INDEPENDENT"};
+class bluforWinElimination {
+    preset = "ELIMINATION";
+    presetParams[] = {"EAST","INDEPENDENT"};
+
+    condition = "";
+    checkInterval = 0;
+
+    winners[] = {"WEST"};
+    winText = "BLUFOR wins by elimination!";
+    winTextParams[] = {};    
+};
 ```
 
 ## TIMEOUT
@@ -30,16 +39,34 @@ Parameter | Erklärung
 Das Spiel dauert eine halbe Stunde und wartet am Ende darauf, dass keine Bluforeinheiten mehr in der Zone "AREA1" sind.
 
 ```sqf
-preset = "TIMEOUT";
-presetParams[] = {1800,"{side _x == WEST && {_x inArea 'AREA1'}} count playableUnits"};
+class opforWinDefense {
+    preset = "TIMEOUT";
+    presetParams[] = {1800,"{side _x == WEST && {_x inArea 'AREA1'}} count playableUnits"};
+
+    condition = "";
+    checkInterval = 0;
+
+    winners[] = {"EAST"};
+    winText = "OPFOR has defended AREA1!";
+    winTextParams[] = {};
+};
 ```
 
 **Beispiel 2:**  
 Das Spiel endet nach einer halben Stunde, egal was ist.
 
 ```sqf
-preset = "TIMEOUT";
-presetParams[] = {1800};
+class timeoutDraw {
+    preset = "TIMEOUT";
+    presetParams[] = {1800};
+
+    condition = "";
+    checkInterval = 0;
+
+    winners[] = {};
+    winText = "Time is up. No winner.";
+    winTextParams[] = {};    
+};
 ```
 
 ## DESTROY
@@ -56,8 +83,17 @@ Parameter | Erklärung
 Das Spiel endet, wenn die Soldaten `soldier1`und `soldier2` getötet wurden.
 
 ```sqf
-preset = "DESTROY";
-presetParams[] = {"soldier1","soldier2"};
+class agentsKilled {
+    preset = "DESTROY";
+    presetParams[] = {"soldier1","soldier2"};
+
+    condition = "";
+    checkInterval = 0;
+
+    winners[] = {"WEST"};
+    winText = "BLUFOR eliminated the agents!";
+    winTextParams[] = {};    
+};
 ```
 
 ## POINTS
@@ -73,8 +109,17 @@ Parameter | Erklärung
 Das Spiel endet, wenn BLUFOR 30 Punkte erreicht hat oder die Mission seit 30 Minuten läuft.
 
 ```sqf
-preset = "POINTS";
-presetParams[] = {"WEST",30,1800};
+class bluforWinPoints {
+    preset = "POINTS";
+    presetParams[] = {"WEST",30,1800};
+
+    condition = "";
+    checkInterval = 0;
+
+    winners[] = {"WEST"};
+    winText = "BLUFOR wins with 30 points!<br/>OPFOR only had %1 points.";
+    winTextParams[] = {"[EAST] call grad_common_fnc_getPoints"};    
+};
 ```
 
 ## CONTROL
@@ -91,8 +136,17 @@ Parameter | Erklärung
 BLUFOR muss die Zone "AREA1" für 30 Sekunden kontrollieren.
 
 ```sqf
-preset = "CONTROL";
-presetParams[] = {"AREA1","WEST",30};
+class bluforCapturedArea1 {
+    preset = "CONTROL";
+    presetParams[] = {"AREA1","WEST",30};
+
+    condition = "";
+    checkInterval = 0;
+
+    winners[] = {"WEST"};
+    winText = "BLUFOR captured AREA1!";
+    winTextParams[] = {};    
+};
 ```
 
 ![](http://i.imgur.com/cuCbQD0.jpg)
