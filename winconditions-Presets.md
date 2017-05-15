@@ -60,6 +60,23 @@ preset = "DESTROY";
 presetParams[] = {"soldier1","soldier2"};
 ```
 
+## POINTS
+Das Points Preset löst aus, wenn eine Seite einen bestimmten Punktestand erreicht hat, oder die Zeit abgelaufen ist.
+
+Parameter | Erklärung
+----------|----------------------------------------------------
+0         | Seite, deren Punktestand geprüft werden soll.
+1         | Punkte, die erreicht werden müssen, um zu gewinnen.
+2         | optional - Zeit, nach der die Mission endet.
+
+**Beispiel:**  
+Das Spiel endet, wenn BLUFOR 30 Punkte erreicht hat oder die Mission seit 30 Minuten läuft.
+
+```sqf
+preset = "POINTS";
+presetParams[] = {"WEST",30,1800};
+```
+
 ## CONTROL
 Das Control Preset löst aus, sobald die angegebene Seite für die angegebene Zeit am Stück die angegebene Zone kontrolliert. Für dieses Preset definieren wir zunächste die Zone mit einem Trigger. Dem Trigger geben wir einen Variablennamen (bspw. "AREA1") und setzen den Haken bei *Server Only*.
 

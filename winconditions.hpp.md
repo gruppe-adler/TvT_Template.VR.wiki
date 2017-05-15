@@ -11,7 +11,7 @@ winText       | String - Text, der am Ende der Mission bei allen Spielern angeze
 winTextParams | Array - Code oder Variablen, die dem winText übergeben werden. Variablen müssen lokal zu allen Clients sein.
 
 ## vorhandene Siegbedingungen
-Es sind bereits zwei Siegbedingungen in der Datei vordefiniert. Diese sind allerdings standardmäßig auskommentiert und wir können sie ohne Bedenken löschen, falls sie nicht zu unserer Mission passen.
+Es sind bereits zwei beispielhafte Siegbedingungen in der Datei vordefiniert. Schauen wir uns eine davon genauer an:
 
 ```sqf
 class bluforeliminated {
