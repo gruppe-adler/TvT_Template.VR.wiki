@@ -1,4 +1,4 @@
-Im TvT-Template ist ein Punkte System enthalten, mit dem der Missionsauthor Punkte an die einzelnen Seiten verteilen kann. Das Punktesystem bringt außerdem ein eigenes [[winconditions|winconditions-Presets]] Preset mit.
+Im TvT-Template ist ein Punkte System enthalten, mit dem der Missionsauthor Punkte an die einzelnen Seiten verteilen kann. Das Punktesystem bringt außerdem ein eigenes [[winconditions|winconditions-Presets#points]] Preset mit.
 
 ## Funktionen
 
