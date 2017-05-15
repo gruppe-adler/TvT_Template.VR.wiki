@@ -8,10 +8,13 @@ Größe und Position eines Sektors definieren wir mittels eines Triggers. Alle E
 ## Funktion eintragen
 Jetzt doppelklicken wir die Area Entity und füllen das Init-Feld mit der `createSector` Funktion aus.
 
-**Syntax:**  
+### Syntax
+
 ```sqf
 [area,sector name,reward,reward per second,lock after capture,capture sides,owner] call grad_sectors_fnc_createSector
 ```
+
+### Parameter
 
 Parameter | Erklärung
 ----------|-----------
@@ -23,8 +26,8 @@ lock after capture | bool (optional) - Kann der Sektor wieder zurückerobert wer
 capture sides | array (optional) - Alle Seiten, die diesen Sektor einnehmen können. (Default: [WEST,EAST,INDEPENDENT])
 owner | side (optional) - Seite, die diesen Sektor bei Spielstart kontrolliert. (Default: sideUnknown)
 
+### Beispiel
 
-**Beispiel:**  
 ```sqf
 [this,"Selakano",10,0,false,[WEST,EAST],EAST] call grad_sectors_fnc_createSector;
 ```
