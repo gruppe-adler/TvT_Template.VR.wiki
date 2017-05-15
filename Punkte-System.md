@@ -3,7 +3,7 @@ Im TvT-Template ist ein Punkte System enthalten, mit dem der Missionsauthor Punk
 ## Funktionen
 
 * [[grad_common_fnc_addPoints]]
-* [[grad_common_fnc_getPoints]]
 * [[grad_common_fnc_setPoints]]
+* [[grad_common_fnc_getPoints]]
 * [[grad_common_fnc_getPointsCategorized]]
 * [[grad_common_fnc_getPointsCategory]]
