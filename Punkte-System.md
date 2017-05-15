@@ -7,3 +7,8 @@ Im TvT-Template ist ein Punkte System enthalten, mit dem der Missionsauthor Punk
 * [[grad_common_fnc_getPoints]]
 * [[grad_common_fnc_getPointsCategorized]]
 * [[grad_common_fnc_getPointsCategory]]
+* [[grad_common_fnc_displayPoints]]
+
+Mit dem "Points" [[winconditions Preset|winconditions-Presets]] werden am Ende des Spiels die Punktestände der Seiten, aufgeschlüsselt nach Kategorie, für alle Spieler angezeigt.
+
+![](http://i.imgur.com/esuBcTR.jpg)
