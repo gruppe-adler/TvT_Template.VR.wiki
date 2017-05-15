@@ -1,4 +1,4 @@
-Das TvT-Template bringt ein eigenes Sector Control System mit.
+Das TvT-Template bringt ein eigenes Sector Control System mit, das nahtlos in das [[Punkte-System]] integriert ist.
 
 ## Sector erstellen
 Größe und Position eines Sektors definieren wir mittels eines Triggers. Alle Einstellungen im Trigger, abgesehen von Größe und Form, bleiben unberührt. Dann erstellen wir eine Area Entity (unter *Systems >> Logic Entities >> Locations >> Area*) und synchronisieren alle Trigger, die die gleichen Sektoreinstellungen erhalten sollen, mit der Area.
