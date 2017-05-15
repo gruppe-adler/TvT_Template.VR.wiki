@@ -7,6 +7,6 @@ Alle vom Benutzer anzupassenden Dateien befinden sich im *USERSCRIPTS* Ordner un
 Im Missionseditor *3DEN* sind alle platzierten Objekte mit Kommentaren versehen, die ihre Funktion und Einstellmöglichkeiten erklären. Die Kommentare sind in der laufenden Mission nicht sichtbar und müssen also nicht gelöscht werden. Alle platzierten Module (unten links auf der Karte) sind nach unseren Standardeinstellungen vorkonfiguriert.
 
 ## Los Geht's
-Die Anleitung in der Sidebar rechts, oder der grüne Pfeil am Ende der Seite, führt uns durch den gesamten Prozess.   
+Es lohnt sich die komplette Konfigurationsanleitung zu lesen. Die Sidebar rechts, oder der grüne Pfeil am Ende der Seite, führt uns durch die Konfiguration.
 
 [![](http://i.imgur.com/G0ZmvsF.png)](Installation)

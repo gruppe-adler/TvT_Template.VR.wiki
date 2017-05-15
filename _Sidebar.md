@@ -4,16 +4,11 @@ TvT Template
 ===============
 
 * [[Home]]
+* [[Installation]]
 * [[Updates]]
 * [[Texteditor]]
 
-### Features
-* [[Missionsparameter]]
-* [[grad-fortifications]]
-* [[grad-listBuymenu]]
-
 ### Konfiguration
-* [[Installation]]
 * [[mission.hpp]]
 * [[missionsettings.hpp]]
 * [[respawn.hpp]]
@@ -26,6 +21,11 @@ TvT Template
 * [[userCivs.hpp]]
 * [[weitere Konfigdateien|weitere-Konfigdateien]]
 
-### Editor
-* [[Inhalt|Editor-Inhalt]]
+### Features
+* [[Inhalt Editor|Editor-Inhalt]]
+* [[Missionsparameter]]
 * [[Spielzone einschränken|Spielzone-einschraenken]]
+* [[Punkte-System]]
+* [[Sector-Control]]
+* [[grad-fortifications]]
+* [[grad-listBuymenu]]
