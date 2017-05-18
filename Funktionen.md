@@ -1,2 +1,2 @@
-* [[grad_common_fnc_addPlayerKilledEH]]
-* [[grad_common_fnc_removePlayerKilledEH]]
+* [[grad_common_fnc_addUnitKilledEH]]
+* [[grad_common_fnc_removeUnitKilledEH]]
