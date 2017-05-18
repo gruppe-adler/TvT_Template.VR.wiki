@@ -16,7 +16,7 @@ canUseMarksmanScopes = 1;
 ```
 
 ## Loadouts
-Hier werden Loadouts für die drei Seiten festgelegt. Alle verfügbaren Loadouts sind [hier](https://github.com/gruppe-adler/grad-factions-tvt#grad-factions-tvt) nachzulesen.
+Hier werden Loadouts für die drei Seiten festgelegt. Alle verfügbaren Loadouts sind [hier](https://github.com/gruppe-adler/grad-factions-tvt#available-loadouts) nachzulesen.
 
 Eintrag              | Erklärung
 ---------------------|-------------------------------------------------------------------------------------------------------------------------------------
