@@ -1,4 +1,4 @@
-Entfernt einen Player-Killed Eventhandler.
+Entfernt einen Player-Killed Eventhandler, der mit [[grad_common_fnc_addPlayerKilledEH]] erstellt wurde.
 
 ### Syntax
 
