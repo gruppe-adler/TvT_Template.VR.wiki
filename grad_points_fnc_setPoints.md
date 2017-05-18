@@ -2,7 +2,7 @@ Setzt die Punkte einer Seite. Gibt zurück ob der Vorgang erfolgreich war (bool)
 
 ## Syntax
 ```sqf
-[side,points] call grad_common_fnc_setPoints;
+[side,points] call grad_points_fnc_setPoints;
 ```
 
 ## Parameter
@@ -14,5 +14,5 @@ points    | number - Punktestand.
 
 ## Beispiel
 ```sqf
-_successful = [WEST,40] call grad_common_fnc_setPoints;
+_successful = [WEST,40] call grad_points_fnc_setPoints;
 ```

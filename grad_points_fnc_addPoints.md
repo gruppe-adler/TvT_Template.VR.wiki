@@ -2,7 +2,7 @@ Fügt einer Seite Punkte hinzu. Gibt neuen Punktestand zurück (Zahl).
 
 ## Syntax
 ```sqf
-[side,points,category] call grad_common_fnc_addPoints;
+[side,points,category] call grad_points_fnc_addPoints;
 ```
 
 ## Parameter
@@ -15,5 +15,5 @@ category  | string (optional) - Die Kategorie, der diese Punkte zugeordnet werde
 
 ## Beispiel
 ```sqf
-_newPoints = [EAST,20,"Vehicles destroyed"] call grad_common_fnc_addPoints;
+_newPoints = [EAST,20,"Vehicles destroyed"] call grad_points_fnc_addPoints;
 ```

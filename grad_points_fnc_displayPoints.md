@@ -2,7 +2,7 @@ Zeigt die aktuellen Punktestände an. Kann auf Server oder Client ausgeführt we
 
 ## Syntax
 ```sqf
-[] call grad_common_fnc_displayPoints;
+[] call grad_points_fnc_displayPoints;
 ```
 
 ## Parameter
@@ -11,7 +11,7 @@ keine
 
 ## Beispiel
 ```sqf
-[] call grad_common_fnc_displayPoints;
+[] call grad_points_fnc_displayPoints;
 ```
 
 ## Bilder

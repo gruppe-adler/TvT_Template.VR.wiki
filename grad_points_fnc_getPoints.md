@@ -2,7 +2,7 @@ Fragt die Punkte einer Seite ab. Rückgabe: Zahl.
 
 ## Syntax
 ```sqf
-[side] call grad_common_fnc_getPoints;
+[side] call grad_points_fnc_getPoints;
 ```
 
 ## Parameter
@@ -13,5 +13,6 @@ side      | side - Die Seite, deren Punktestand abgefragt werden soll.
 
 ## Beispiel
 ```sqf
-_points = [WEST] call grad_common_fnc_getPoints;
+_points = [WEST] call grad_points_fnc_getPoints;
 ```
+    

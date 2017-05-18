@@ -2,7 +2,7 @@ Fragt die Punkte einer Seite aus einer Kategorie ab. Funktioniert nur auf dem Se
 
 ## Syntax
 ```sqf
-[side,category] call grad_common_fnc_getPointsCategory;
+[side,category] call grad_points_fnc_getPointsCategory;
 ```
 
 ## Parameter
@@ -14,5 +14,5 @@ category  | string - Kategorie, deren Punktestand abgefragt werden soll.
 
 ## Beispiel
 ```sqf
-_pointsOther = [WEST,"Other"] call grad_common_fnc_getPointsCategory;
+_pointsOther = [WEST,"Other"] call grad_points_fnc_getPointsCategory;
 ```
