@@ -22,6 +22,7 @@ TvT Template
 * [[weitere Konfigdateien|weitere-Konfigdateien]]
 
 ### Features
+* [[Funktionen]]
 * [[Inhalt Editor|Editor-Inhalt]]
 * [[Missionsparameter]]
 * [[Spielzone einschränken|Spielzone-einschraenken]]
