@@ -1,10 +1,8 @@
-Inhalt:
-<!-- TOC depthFrom:1 depthTo:2 withLinks:1 updateOnSave:1 orderedList:0 -->
+# Inhalt:
 
-	- [grad_common_fnc_addPlayerKilledEH](#gradcommonfncaddplayerkilledeh)
-	- [grad_common_fnc_removePlayerKilledEH](#gradcommonfncremoveplayerkilledeh)
+- [grad_common_fnc_addPlayerKilledEH](#gradcommonfncaddplayerkilledeh)
+- [grad_common_fnc_removePlayerKilledEH](#gradcommonfncremoveplayerkilledeh)
 
-<!-- /TOC -->
 
 ## grad_common_fnc_addPlayerKilledEH
 Player-Killed Eventhandler, der nur auf dem Server ausgeführt wird, sobald eine Spielereinheit stirbt. Dem Code werden die folgenden Parameter übergeben:
