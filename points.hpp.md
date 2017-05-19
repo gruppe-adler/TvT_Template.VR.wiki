@@ -29,3 +29,9 @@ class INDEPENDENT {
 
 };
 ```
+
+***
+
+Weiter geht's mit der scopeWeapons.hpp.
+
+[![](http://i.imgur.com/G0ZmvsF.png)](scopeWeapons.hpp)

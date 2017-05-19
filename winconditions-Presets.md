@@ -153,6 +153,6 @@ class bluforCapturedArea1 {
 
 ***
 
-Weiter geht's mit der scopeWeapons.hpp.
+Weiter geht's mit der points.hpp.
 
-[![](http://i.imgur.com/G0ZmvsF.png)](scopeWeapons.hpp)
+[![](http://i.imgur.com/G0ZmvsF.png)](points.hpp)
