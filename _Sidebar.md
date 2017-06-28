@@ -14,7 +14,7 @@ Konfiguration
 * [[briefing.sqf]]
 * [[civSettings.hpp]]
 * [[garbageCollector.hpp]]
-* [[loadouts.hpp.md]]
+* [[loadouts.hpp]]
 * [[missionInfo.hpp]]
 * [[missionsettings.hpp]]
 * [[respawnSettings.hpp]]
