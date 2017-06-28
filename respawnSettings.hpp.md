@@ -1,4 +1,4 @@
-In *USERSCRIPTS\respawn.hpp* werden die Respawneinstellungen festgelegt.
+In *USER\respawnSettings.hpp* werden die Respawneinstellungen festgelegt.
 
 ## Wave Respawn
 Hier werden die Wave Respawn Einstellungen festgelegt. Alle Zeitwerte in Sekunden.
@@ -45,9 +45,3 @@ Blufor hat Permadeath, bei Opfor respawnt jeder Spieler einzelnd 10 Sekunden nac
 respawnTimeBlu = 9999;
 respawnTimeOpf = 10;
 ```
-
-***
-
-Weiter geht's mit der winconditions.hpp.
-
-[![](http://i.imgur.com/G0ZmvsF.png)](winconditions.hpp)

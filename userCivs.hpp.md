@@ -1,4 +1,4 @@
-In *USERSCRIPTS\userCivs.hpp* wird das [grad-civs](https://github.com/gruppe-adler/grad-civs) Modul konfiguriert. grad-civs spawnt automatisch Zivilisten in der Nähe der Spieler.
+In *USER\userCivs.hpp* wird das [grad-civs](https://github.com/gruppe-adler/grad-civs) Modul konfiguriert. grad-civs spawnt automatisch Zivilisten in der Nähe der Spieler.
 
 ## Einstellungen
 Zunächst werden einige grundsätzliche Einstellungen festgelegt.
@@ -20,10 +20,3 @@ headgear  | Helme / Mützen
 faces     | Gesichter
 goggles   | Brillen / Masken
 backpacks | Rucksäcke
-
-
-***
-
-Als letztes schauen wir uns noch die übrigen Konfigdateien an.
-
-[![](http://i.imgur.com/G0ZmvsF.png)](weitere-Konfigdateien)

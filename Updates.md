@@ -4,4 +4,4 @@ Ab dem ersten Release werden alle Updates rückwärtskompatibel sein, sofern nic
 2. neue Version des Templates herunterladen und umbenennen (z.B. `TvT_myMission.Altis`)
 3. die folgenden Dateien aus der alten Version (`TvT_myMission.Altis.Backup`) in die neue Version (`TvT_myMission.Altis`) kopieren und ggf. Existierende damit überschreiben:
   * *mission.sqm*
-  * *USERSCRIPTS* (Ordner + Inhalt)
+  * *USER* (Ordner + Inhalt)

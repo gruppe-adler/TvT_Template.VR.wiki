@@ -150,9 +150,3 @@ class bluforCapturedArea1 {
 ```
 
 ![](http://i.imgur.com/cuCbQD0.jpg)
-
-***
-
-Weiter geht's mit der points.hpp.
-
-[![](http://i.imgur.com/G0ZmvsF.png)](points.hpp)

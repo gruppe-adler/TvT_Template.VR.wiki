@@ -3,7 +3,7 @@ GRAD ListBuymenu ist im TvT Template vorinstalliert.
 Eine kurze Übersicht über die wichtigsten Funktionen gibt es hier. Die komplette Dokumentation gibt es in englischer Sprache im [grad-listBuymenu Wiki](https://github.com/gruppe-adler/grad-listBuymenu/wiki).
 
 ## Sortiment erstellen
-In *USERSCRIPTS\userBuyables.hpp* erstellen wir ein neues Sortiment namens "AmericanStuff". Dort soll es die Kategorie "Vehicles" geben, in der man insgesamt 10 Quadbikes für je 800 Credits kaufen kann.
+In *USER\userBuyables.hpp* erstellen wir ein neues Sortiment namens "AmericanStuff". Dort soll es die Kategorie "Vehicles" geben, in der man insgesamt 10 Quadbikes für je 800 Credits kaufen kann.
 
 ```sqf
 class AmericanStuff {

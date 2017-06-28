@@ -32,9 +32,3 @@ Das Suffix *VR* sagt dem Spiel, auf welcher Karte die Mission spielt. Die darauf
 | VT5 Suomi Finland | vt5                |
 | Bystrica          | Woodland_ACR       |
 | Zargabad          | Zargabad           |
-
-***
-
-Weiter geht's mit den Voreinstellungen außerhalb von 3DEN.
-
-[![](http://i.imgur.com/G0ZmvsF.png)](mission.hpp)

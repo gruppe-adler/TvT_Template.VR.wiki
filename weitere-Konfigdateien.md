@@ -1,4 +1,4 @@
-Im *USERSCRIPTS* Ordner sind noch weitere Dateien enthalten, die wir uns bis jetzt noch nicht angeschaut haben. Diese sind für fortgeschrittene Benutzer gedacht.
+Im *USER* Ordner sind noch weitere Dateien enthalten, die wir uns bis jetzt noch nicht angeschaut haben. Diese sind für fortgeschrittene Benutzer gedacht.
 
 Datei                  | Erklärung
 -----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------

@@ -1,4 +1,4 @@
-In *USERSCRIPTS\points.hpp* wird definiert, wer wie viele Punkte für welches Ereignis erhalten soll.
+In *USER\points.hpp* wird definiert, wer wie viele Punkte für welches Ereignis erhalten soll.
 
 Jedes Ereignis kann dabei zusätzlich noch einmal in den BLUFOR, OPFOR und INDEPENDENT Klassen definiert werden, um den Standardwert zu überschreiben.
 
@@ -29,9 +29,3 @@ class INDEPENDENT {
 
 };
 ```
-
-***
-
-Weiter geht's mit der scopeWeapons.hpp.
-
-[![](http://i.imgur.com/G0ZmvsF.png)](scopeWeapons.hpp)

@@ -3,7 +3,6 @@ Wir können unsere Skriptdateien natürlich auch mit dem Windows eigenen Editor 
 ## [Atom](https://atom.io/)
 
 [Github Desktop](https://desktop.github.com/) integrierter Texteditor. Nützliche Addons:
-* [Keyboard-Localization](https://atom.io/packages/keyboard-localization)
 * [SQF Paket](https://atom.io/packages/language-arma-atom)
 * [Minimap](https://atom.io/packages/minimap)
 

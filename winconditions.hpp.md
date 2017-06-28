@@ -1,4 +1,4 @@
-In *USERSCRIPTS\winconditions.hpp* werden die Siegbedingungen für die Mission festgelegt.
+In *USER\winconditions.hpp* werden die Siegbedingungen für die Mission festgelegt.
 
 Eintrag       | Erklärung
 --------------|---------------------------------------------------------------------------------------------------------------------------

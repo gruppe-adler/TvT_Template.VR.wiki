@@ -8,21 +8,27 @@ TvT Template
 * [[Updates]]
 * [[Texteditor]]
 
-### Konfiguration
-* [[mission.hpp]]
+Konfiguration
+===============
+
+* [[briefing.sqf]]
+* [[civSettings.hpp]]
+* [[garbageCollector.hpp]]
+* [[loadouts.hpp.md]]
+* [[missionInfo.hpp]]
 * [[missionsettings.hpp]]
-* [[respawn.hpp]]
+* [[respawnSettings.hpp]]
 * [[winconditions.hpp]]
 * [[winconditions Presets|winconditions-Presets]]
 * [[points.hpp]]
 * [[scopeWeapons.hpp]]
 * [[userloadouts.hpp]]
-* [[briefing.sqf]]
 * [[userInit.sqf]]
-* [[userCivs.hpp]]
 * [[weitere Konfigdateien|weitere-Konfigdateien]]
 
-### Features
+Features
+===============
+
 * [[Funktionen]]
 * [[Inhalt Editor|Editor-Inhalt]]
 * [[Missionsparameter]]

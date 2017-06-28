@@ -1,4 +1,4 @@
-In *USERSCRIPTS\mission.hpp* sind die allgemeinen Missionsinfos definiert. Diese Datei ist direkt in der `description.ext` inkludiert - fortgeschrittene Nutzer können hier also eigene Configs einbinden.
+In *USER\missionInfo.hpp* sind die allgemeinen Missionsinfos definiert. Diese Datei ist direkt in der `description.ext` inkludiert - fortgeschrittene Nutzer können hier also eigene Configs einbinden.
 
 Eintrag       | Erklärung
 --------------|-------------------------------------------------------------------------------
@@ -15,9 +15,3 @@ onLoadName = "Max TvT Mission";
 onLoadMission = "Das hier ist meine erste TvT Mission";
 loadScreen = "data\loadpic.paa";
 ```
-
-***
-
-Weiter geht's mit der missionsettings.hpp.
-
-[![](http://i.imgur.com/G0ZmvsF.png)](missionsettings.hpp)

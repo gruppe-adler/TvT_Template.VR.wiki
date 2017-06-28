@@ -1,4 +1,4 @@
-In *USERSCRIPTS\userloadouts.hpp* können wir eigene Loadouts definieren, die dann in der [[missionsettings.hpp]] auswählbar sind. Wenn man vorher nie [Klassen](https://community.bistudio.com/wiki/Class_Inheritance) benutzt hat, ist das nicht ganz einfach. Brauchen wir keine eigenen Loadouts, so können wir diese Seite komplett überspringen.
+In *USER\userloadouts.hpp* können wir eigene Loadouts definieren, die dann in der [[missionsettings.hpp]] auswählbar sind. Wenn man vorher nie [Klassen](https://community.bistudio.com/wiki/Class_Inheritance) benutzt hat, ist das nicht ganz einfach. Brauchen wir keine eigenen Loadouts, so können wir diese Seite komplett überspringen.
 
 Im Folgenden wollen wir beispielhaft *Polizei* Loadouts erstellen. Alle verwendeten Namen können analog zu den Beispielen für die eigenen Loadouts frei gewählt werden.
 
@@ -7,7 +7,7 @@ Das verwendete Modul - **Gr**uppe **Ad**ler Loadout - ist ein klassenbasiertes L
 Die vollständige Dokumentation mit allen Details zum Loadoutsystem gibt es unter [github/gruppe-adler/grad-loadout](https://github.com/gruppe-adler/grad-loadout) auf Englisch. Wir beschäftigen uns auf dieser Seite aber zunächst nur mit unserem speziellen Anwendungsfall, nämlich Loadouts für unsere Mission zu erstellen.
 
 ## Vorarbeit
-Im Ordner *node_modules\grad-factions-tvt* finden wir die Datei *TEMPLATE.hpp*. Diese kopieren wir uns in den *USERSCRIPTS* Ordner und benennen sie um zu *Polizei.hpp*. Diese Datei müssen wir jetzt in unsere *userloadouts.hpp* einbinden, indem wir schreiben:
+Im Ordner *node_modules\grad-factions-tvt* finden wir die Datei *TEMPLATE.hpp*. Diese kopieren wir uns in den *USER* Ordner und benennen sie um zu *Polizei.hpp*. Diese Datei müssen wir jetzt in unsere *userloadouts.hpp* einbinden, indem wir schreiben:
 
 ```sqf
 #include "Polizei.hpp"`
@@ -112,10 +112,3 @@ addItemsToBackpack[] = {
   LIST_10("ACE_fieldDressing")
 };
 ```
-
-
-***
-
-Weiter geht's mit der briefing.sqf.
-
-[![](http://i.imgur.com/G0ZmvsF.png)](briefing.sqf)
