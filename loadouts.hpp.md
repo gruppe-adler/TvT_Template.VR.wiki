@@ -12,9 +12,9 @@ loadoutFactionInd | String - Legt Loadouts für AAF Einheiten fest
 NATO Einheiten erhalten US OCP Loadouts, CSAT Einheiten sind irrelevant/unverändert, AAF Einheiten bekommen Bundeswehr Flecktarn Loadouts.
 
 ```sqf
-loadoutFactionBlu = "USOCP";
+loadoutFactionBlu = "us_army";
 loadoutFactionOpf = "";
-loadoutFactionInd = "BWFleck";
+loadoutFactionInd = "ger_heer_w";
 ```
 
 ## Zusatzoptionen
