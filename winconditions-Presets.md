@@ -31,17 +31,18 @@ class bluforWinElimination {
 Das Timeout Preset löst aus, nachdem eine feste Zeit abgelaufen ist. Dieses Preset ist zum Beispiel nützlich, um in einem Verteidigungsszenario den Verteidiger nach einer bestimmten Zeit zum Sieger zu erklären. Das Preset unterstützt außerdem eine zweite, optionale Bedingung, die zusätzlich zur abgelaufenen Zeit erfüllt sein muss.
 
 Parameter | Erklärung
-----------|---------------------------------
+----------|-------------------------------------------------------------------------------------
 0         | Zeit in Sekunden
 1         | optional - Zusätzliche Bedingung
+2         | optional - Array von Restzeiten in Sekunden, zu denen alle Spieler informiert werden
 
 **Beispiel 1:**  
-Das Spiel dauert eine halbe Stunde und wartet am Ende darauf, dass keine Bluforeinheiten mehr in der Zone "AREA1" sind.
+Das Spiel dauert eine halbe Stunde und wartet am Ende darauf, dass keine Bluforeinheiten mehr in der Zone "AREA1" sind. 10 Minuten, 5 Minuten und eine Minute vor Spielende erhalten die Spieler eine kurze Nachricht über die Restzeit.
 
 ```sqf
 class opforWinDefense {
     preset = "TIMEOUT";
-    presetParams[] = {1800,"{side _x == WEST && {_x inArea 'AREA1'}} count playableUnits"};
+    presetParams[] = {1800,"{side _x == WEST && {_x inArea 'AREA1'}} count playableUnits",{600,300,60}};
 
     condition = "";
     checkInterval = 0;
