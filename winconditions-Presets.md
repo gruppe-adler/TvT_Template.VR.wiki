@@ -3,12 +3,12 @@ Presets sind gängige Siegbedingungen, die im TvT Template mitgelieferte Funktio
 ## ELIMINATION
 Das Elimination Preset löst aus, sobald keine Einheiten der als Parameter übergebenen Seiten mehr leben.
 
-Parameter | Erklärung
-----------|------------------------------------------------------------------------------------
-0         | Seite, die eliminiert sein muss. (WEST / EAST / INDEPENDENT / CIVILIAN).
-1         | optional - Seite, die eliminiert sein muss. (WEST / EAST / INDEPENDENT / CIVILIAN).
-2         | optional - Seite, die eliminiert sein muss. (WEST / EAST / INDEPENDENT / CIVILIAN).
-3         | optional - Seite, die eliminiert sein muss. (WEST / EAST / INDEPENDENT / CIVILIAN).
+Parameter | Typ           | Erklärung
+----------|---------------|------------------------------------------------------------------------------------
+0         | side (string) | Seite, die eliminiert sein muss. (WEST / EAST / INDEPENDENT / CIVILIAN).
+1         | side (string) | optional - Seite, die eliminiert sein muss. (WEST / EAST / INDEPENDENT / CIVILIAN).
+2         | side (string) | optional - Seite, die eliminiert sein muss. (WEST / EAST / INDEPENDENT / CIVILIAN).
+3         | side (string) | optional - Seite, die eliminiert sein muss. (WEST / EAST / INDEPENDENT / CIVILIAN).
 
 **Beispiel:**  
 Missionsende, wenn OPFOR und INDEPENDENT ausgeschaltet sind.
@@ -30,11 +30,11 @@ class bluforWinElimination {
 ## TIMEOUT
 Das Timeout Preset löst aus, nachdem eine feste Zeit abgelaufen ist. Dieses Preset ist zum Beispiel nützlich, um in einem Verteidigungsszenario den Verteidiger nach einer bestimmten Zeit zum Sieger zu erklären. Das Preset unterstützt außerdem eine zweite, optionale Bedingung, die zusätzlich zur abgelaufenen Zeit erfüllt sein muss.
 
-Parameter | Erklärung
-----------|-------------------------------------------------------------------------------------
-0         | Zeit in Sekunden
-1         | optional - Zusätzliche Bedingung
-2         | optional - Array von Restzeiten in Sekunden, zu denen alle Spieler informiert werden
+Parameter | Typ              | Erklärung
+----------|------------------|-------------------------------------------------------------------------------------
+0         | number           | Zeit in Sekunden
+1         | code (string)    | optional - Zusätzliche Bedingung
+2         | array of numbers | optional - Array von Restzeiten in Sekunden, zu denen alle Spieler informiert werden
 
 **Beispiel 1:**  
 Das Spiel dauert eine halbe Stunde und wartet am Ende darauf, dass keine Bluforeinheiten mehr in der Zone "AREA1" sind. 10 Minuten, 5 Minuten und eine Minute vor Spielende erhalten die Spieler eine kurze Nachricht über die Restzeit.
@@ -73,12 +73,12 @@ class timeoutDraw {
 ## DESTROY
 Das Destroy Preset löst aus, wenn alle Objekte / Einheiten, die in den `presetParams` übergeben wurden, zerstört oder tot sind.
 
-Parameter | Erklärung
-----------|----------------------------------------------------------
-0         | Objekt oder Einheit, die zerstört werden muss.
-1         | optional - Objekt oder Einheit, die zerstört werden muss.
-2         | optional - Objekt oder Einheit, die zerstört werden muss.
-...       | ...
+Parameter | Typ             | Erklärung
+----------|-----------------|----------------------------------------------------------
+0         | object (string) | Objekt oder Einheit, die zerstört werden muss.
+1         | object (string) | optional - Objekt oder Einheit, die zerstört werden muss.
+2         | object (string) | optional - Objekt oder Einheit, die zerstört werden muss.
+...       | object (string) | ...
 
 **Beispiel:**  
 Das Spiel endet, wenn die Soldaten `soldier1`und `soldier2` getötet wurden.
@@ -100,11 +100,11 @@ class agentsKilled {
 ## POINTS
 Das Points Preset löst aus, wenn eine Seite einen bestimmten Punktestand erreicht hat, oder die Zeit abgelaufen ist.
 
-Parameter | Erklärung
-----------|----------------------------------------------------
-0         | Seite, deren Punktestand geprüft werden soll.
-1         | Punkte, die erreicht werden müssen, um zu gewinnen.
-2         | optional - Zeit, nach der die Mission endet.
+Parameter | Typ                       | Erklärung
+----------|---------------------------|----------------------------------------------------
+0         | side (string)             | Seite, deren Punktestand geprüft werden soll.
+1         | number oder code (string) | Punkte, die erreicht werden müssen, um zu gewinnen.
+2         | number                    | optional - Zeit, nach der die Mission endet.
 
 **Beispiel:**  
 Das Spiel endet, wenn BLUFOR 30 Punkte erreicht hat oder die Mission seit 30 Minuten läuft.
@@ -126,11 +126,11 @@ class bluforWinPoints {
 ## CONTROL
 Das Control Preset löst aus, sobald die angegebene Seite für die angegebene Zeit am Stück die angegebene Zone kontrolliert. Für dieses Preset definieren wir zunächste die Zone mit einem Trigger. Dem Trigger geben wir einen Variablennamen (bspw. "AREA1") und setzen den Haken bei *Server Only*.
 
-Parameter | Erklärung
-----------|---------------------------------------------------------------------------
-0         | Variablenname des Triggers, der die Zone definiert.
-1         | Seite, die die Zone einnehmen muss. (WEST / EAST / INDEPENDENT)
-2         | optional - Zeit in Sekunden, die die angegebene Seite die angegebene Zone halten muss. Default: 0
+Parameter | Typ           | Erklärung
+----------|---------------|--------------------------------------------------------------------------------------------------
+0         | string        | Variablenname des Triggers, der die Zone definiert.
+1         | side (string) | Seite, die die Zone einnehmen muss. (WEST / EAST / INDEPENDENT)
+2         | number        | optional - Zeit in Sekunden, die die angegebene Seite die angegebene Zone halten muss. Default: 0
 
 
 **Beispiel:**  
