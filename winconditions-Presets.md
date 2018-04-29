@@ -103,7 +103,7 @@ Das Points Preset löst aus, wenn eine Seite einen bestimmten Punktestand erreic
 Parameter | Typ                       | Erklärung
 ----------|---------------------------|----------------------------------------------------
 0         | side (string)             | Seite, deren Punktestand geprüft werden soll.
-1         | number oder code (string) | Punkte, die erreicht werden müssen, um zu gewinnen.
+1         | number or code (string) | Punkte, die erreicht werden müssen, um zu gewinnen.
 2         | number                    | optional - Zeit, nach der die Mission endet.
 
 **Beispiel:**  
