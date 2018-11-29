@@ -35,6 +35,6 @@ Features
 * [[Spielzone einschränken|Spielzone-einschraenken]]
 * [[Punkte-System]]
 * [[Sector-Control]]
-* [[Lineare SD|Linear-Sectordefense]]
+* [[Linear SD|Linear-Sectordefense]]
 * [[grad-fortifications]]
 * [[grad-listBuymenu]]
