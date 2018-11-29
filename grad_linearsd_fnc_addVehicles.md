@@ -26,4 +26,4 @@ side  |  side - Seite, zu der diese Fahrzeuge gehören. Wenn Blufor angreift, we
 [gameLogic,WEST] call grad_linearsd_fnc_addVehicles;
 ```
 
-![](https://i.imgur.com/FGYYDXL.png)
+[![](https://i.imgur.com/FGYYDXL.png)](https://i.imgur.com/FGYYDXL.png)
