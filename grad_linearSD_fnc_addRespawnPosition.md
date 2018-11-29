@@ -23,4 +23,4 @@ gameLogic  | object - Die oben genannte Gamelogic.
 [this] call grad_linearSD_fnc_addRespawnPosition;
 ```
 
-![](https://i.imgur.com/cnrJKoP.png)
+[![](https://i.imgur.com/cnrJKoP.png)](https://i.imgur.com/cnrJKoP.png)

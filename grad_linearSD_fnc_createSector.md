@@ -26,4 +26,4 @@ sectorID   | number - ID des Sektors. Parallele Sektoren haben die gleiche ID.
 [this,"Kalithea",EAST,3] call grad_linearsd_fnc_createSector;
 ```
 
-![](https://i.imgur.com/caUoyA3.png)
+[![](https://i.imgur.com/caUoyA3.png)](https://i.imgur.com/caUoyA3.png)
