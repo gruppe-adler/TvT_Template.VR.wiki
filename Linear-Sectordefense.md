@@ -2,6 +2,20 @@ Die Lineare Sectordefense ist ein Spielmodus, der sich in das TvT_Template integ
 
 Das Spielfeld besteht aus mehreren miteinander verketteten Sektoren, die nacheinander eingenommen werden müssen. Das Spiel teilt sich in mehrere Runden auf. Pro Runde gibt es jeweils einen Angreifer und einen Verteidiger. Der Gewinner einer Runde ist in der folgenden Runde der Angreifer. Nach einer Runde respawnen alle Spieler.
 
+## Allgemeines Setup
+Alle typischen TvT_Template Einstellungen greifen weiterhin, mit den folgenden Ausnahmen:
+* Punkte-System ist nicht aktiv
+* Respawn-System ist nicht aktiv
+* Winconditions sind nicht aktiv
+
+Um den Spielmodus zu aktivieren benötigen wir die Funktion [[grad_linearSD_fnc_startLinearSD]].
+
+## Mehr Information
+* [[Spielmodus aktivieren|grad_linearSD_fnc_startLinearSD]]
+* [[Sektoren erstellen|grad_linearSD_fnc_createSector]]
+
+
+
 ## Spielfeld Beispiel
 
 In diesem Beispiel muss immer einer von zwei parallelen Sektoren erobert werden, um die Runde zu gewinnen.
