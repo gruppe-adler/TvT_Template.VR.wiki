@@ -1,6 +1,6 @@
-Fügt einem [[Linear-Sectordefense]] Sektor Verteidigungsobjekte hinzu. Funktion wird über 3den Editor in das Init-Feld einer GameLogic geschrieben, die mit dem Trigger des Sektors synchronisiert ist. GameLogic wird mit den Verteidigungsobjekten synchronisiert.
+Fügt einem [[Linear-Sectordefense]] Sektor statische Objekte hinzu. Funktion wird über 3den Editor in das Init-Feld einer GameLogic geschrieben, die mit dem Trigger des Sektors synchronisiert ist. GameLogic wird mit den Verteidigungsobjekten synchronisiert.
 
-Die hier hinterlegten Objekte werden bei Missionsstart gespeichert und ausgeblendet. Nur die Objekte der aktuellen Angriffs- und Verteidigungssektoren werden eingeblendet. Die Funktion hilft also bei vielen sektorspezifischen Objekten, die Performance aufrecht zu erhalten.
+Die hier hinterlegten Objekte werden bei Missionsstart gespeichert und ausgeblendet. Nur die Objekte der aktuellen Angriffs- und Verteidigungssektoren werden eingeblendet. Die Funktion hilft also, bei vielen sektorspezifischen Objekten, die Performance aufrecht zu erhalten.
 
 Diese Funktion ist optional.
 
