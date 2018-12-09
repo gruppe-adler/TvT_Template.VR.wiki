@@ -29,7 +29,8 @@ Die Rundenlänge beträgt eine halbe Stunde.
 Im Editor setzen wir das Datum auf den 27.04.2018.  
 Runde 2 wird am 28.04.2018 um 03:00 Uhr stattfinden.  
 Runde 3 beginnt am 30.04.2018 um 07:20 Uhr.  
-Die vierte Runde beginnt am 02.05.2018 um 12:10 Uhr (`_dateAndTimeArray`).
+Die vierte Runde beginnt am 02.05.2018 um 12:10 Uhr.  
+(`_dateAndTimeArray`).
 
 ```sqf
 [{
