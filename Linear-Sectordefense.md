@@ -17,7 +17,6 @@ Um den Spielmodus zu aktivieren benötigen wir die Funktion [[grad_linearSD_fnc_
 * [[Fahrzeuge/statische Waffen hinzufügen|grad_linearsd_fnc_addVehicles]]
 * [[Statische Objekte hinzufügen|grad_linearSD_fnc_addFortifications]]
 * [[Spielzone einschränken|Spielzone-einschraenken]]
-* [[Beispielmission]]
 
 
 ## Spielfeld Beispiel
