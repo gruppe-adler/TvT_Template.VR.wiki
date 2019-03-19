@@ -11,7 +11,7 @@ Jetzt doppelklicken wir die Area Entity und füllen das Init-Feld mit der `creat
 ### Syntax
 
 ```sqf
-[area,sector name,reward,reward per second,lock after capture,capture sides,owner] call grad_sectors_fnc_createSector
+[area,sector name,reward,reward per second,lock after capture,capture sides,owner,notify,onsectorcaptured,sectordata,capturemode] call grad_sectors_fnc_createSector
 ```
 
 ### Parameter
@@ -25,6 +25,10 @@ reward per second | number (optional) - Anzahl an Punkten, die die kontrollieren
 lock after capture | bool (optional) - Kann der Sektor wieder zurückerobert werden, wenn er einmal eingenommen wurde? (Default: false)
 capture sides | array (optional) - Alle Seiten, die diesen Sektor einnehmen können. (Default: [WEST,EAST,INDEPENDENT])
 owner | side (optional) - Seite, die diesen Sektor bei Spielstart kontrolliert. (Default: sideUnknown)
+notify | boolean (optional) - Hint für alle Spieler zeigen, wenn Sektor eingenommen wird.
+onsectorcaptured | code (optional) - Wird ausgeführt, wenn Sektor eingenommen worden ist. Params sind [_trigger,_newOwner,_oldOwner]
+sectordata | string - Unklare Funktion
+capturemode | [number,number] - 0/1 == capture mode strength/time, 0-9999 captureTime
 
 ### Beispiel
 
