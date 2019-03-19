@@ -22,7 +22,7 @@ area | object - Die Area Entity (im Init-Feld gleich der Variablen `this`)
 sector name | string (optional) - Der Name des Sektors. (Default: leer)
 reward | number (optional) - Anzahl an Punkten, die eine Seite für die Einnahme erhält. (Default: 1)
 reward per second | number (optional) - Anzahl an Punkten, die die kontrollierende Seite pro Sekunde erhält. (Default: 0)
-lock after capture | bool (optional) - Kann der Sektor wieder zurückerobert werden, wenn er einmal eingenommen wurde? (Default: false)
+lock after capture | bool (optional) - Gehört der Sektor für immer der ersten einnehmenden Seite (abseits der initialen Seite)? (Default: false)
 capture sides | array (optional) - Alle Seiten, die diesen Sektor einnehmen können. (Default: [WEST,EAST,INDEPENDENT])
 owner | side (optional) - Seite, die diesen Sektor bei Spielstart kontrolliert. (Default: sideUnknown)
 notify | boolean (optional) - Hint für alle Spieler zeigen, wenn Sektor eingenommen wird.
