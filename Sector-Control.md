@@ -33,7 +33,7 @@ capturemode | [number,number] - 0/1 == capture mode strength/time, 0-9999 captur
 ### Beispiel
 
 ```sqf
-[this,"Selakano",10,0,false,[WEST,EAST],EAST] call grad_sectors_fnc_createSector;
+[this,"Tankstelle",10,0,true,[WEST,EAST],independent, true, {}, "", [1,10]] call grad_sectors_fnc_createSector;
 ```
 
 ![](http://i.imgur.com/nsb4yyx.png)
