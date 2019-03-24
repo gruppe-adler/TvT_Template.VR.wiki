@@ -1,4 +1,4 @@
-Fragt die Punkte einer Seite aus einer Kategorie ab. Funktioniert nur auf dem Server. Rückgabe: Zahl.
+Fragt die Punkte einer Seite aus einer Kategorie ab. Rückgabe: Zahl.
 
 ## Syntax
 ```sqf
