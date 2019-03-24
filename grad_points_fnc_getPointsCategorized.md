@@ -1,4 +1,4 @@
-Fragt alle Punkte einer Seite aufgeteilt nach Kategorien ab. Funktioniert nur auf dem Server. Rückgabe: Array
+Fragt alle Punkte einer Seite aufgeteilt nach Kategorien ab. Rückgabe: Array
 
 ## Syntax
 ```sqf
