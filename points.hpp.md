@@ -29,3 +29,17 @@ class INDEPENDENT {
 
 };
 ```
+
+## Punkte abfragen
+
+Um die hier verteilten Punkte mit einem eigenen Skript pro Kategorie abzufragen, müssen die folgenden Kategorie-Namen verwendet werden:
+
+Ereignis     | Kategorie Name
+-------------|--------------------------------------------------------------
+playerKilled | "Players killed"
+aiKilled     | "AI killed"
+civKilled    | "Civilians killed"
+
+```sqf
+[west, "Players killed"] call grad_points_fnc_getPointsCategory
+```
