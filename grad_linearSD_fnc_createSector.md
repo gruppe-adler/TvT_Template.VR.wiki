@@ -18,7 +18,7 @@ Parameter  | Erklärung
 gameLogic  | object - Die oben genannte Gamelogic.
 sectorName | string - Name des Sektors (wird in zugehörigen Tasks verwendet).
 owner      | side - Anfänglicher Besitzer des Sektors.
-sectorID   | number - ID des Sektors. Parallele Sektoren haben die gleiche ID.
+sectorID   | number - ID des Sektors. Parallele Sektoren haben die gleiche ID. ACHTUNG: IDs starten bei 0 und müssen fortlaufend hochzählen.
 
 ## Beispiel
 
