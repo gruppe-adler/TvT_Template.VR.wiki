@@ -3,15 +3,19 @@ grad-civs spawnt zufällig um die Spieler herum Zivilisten mit zufälligem Verha
 
 ## Einstellungen
 
-| Einstellung         | Effekt                                                                                                       |
-|:--------------------|:-------------------------------------------------------------------------------------------------------------|
-| enableCivs          | 0/1 - Schaltet Zivilisten ein oder aus.                                                                      |
-| maxCivs             | Number - Maximale Anzahl an Zivilisten, die gleichzeitig existieren können.                                  |
-| spawnDistances      | Array - Mindest- und Maximalabstand zu allen Spielern, in dem Zivilisten spawnen können.                     |
-| backpackProbability | Number 0-1 - Wahrscheinlichkeit, dass Zivilisten mit einem Rucksack spawnen.                                 |
-| exitOn              | String - Codebedingung, ab der keine weiteren Zivilisten mehr spawnen. Beispiel: `"CBA_missionTime > 1800"`. |
-| onSpawn             | String - Code, der ausgeführt wird, wenn ein Zivilist spawnt                                                 |
-| onHeldUp            | String - Code, der ausgeführt wird, wenn ein Zivilist anhält, weil ein Spieler die Waffe auf ihn richtet     |
+| Einstellung              | Effekt                                                                                                       |
+|:-------------------------|:-------------------------------------------------------------------------------------------------------------|
+| enableCivs               | 0/1 - Schaltet Zivilisten ein oder aus.                                                                      |
+| backpackProbability      | Number 0-1 - Wahrscheinlichkeit, dass Zivilisten mit einem Rucksack spawnen.                                 |
+| exitOn                   | String - Codebedingung, ab der keine weiteren Zivilisten mehr spawnen. Beispiel: `"CBA_missionTime > 1800"`. |
+| onSpawn                  | String - Code, der ausgeführt wird, wenn ein Zivilist spawnt                                                 |
+| onHeldUp                 | String - Code, der ausgeführt wird, wenn ein Zivilist anhält, weil ein Spieler die Waffe auf ihn richtet     |
+| maxCivsOnFoot            | Number - Maximale Anzahl an Zivilisten die zu Fuß durch die Gegend latschen                                  |
+| maxCivsInVehicles        | Number - Maximale Anzahl an Zivilisten die mit Auto fahren. Achtung: inkludiert Beifahrer und Passagiere     |
+| maxCivsResidents         | Maximale Anzahl an Zivilisten mit festem Wohnsitz                                                            |
+| spawnDistancesOnFoot     | Array - Mindest- und Maximalabstand zu allen Spielern, in dem Zivilisten zu Fuß spawnen können               |
+| spawnDistancesInVehicles | Array - Mindest- und Maximalabstand zu allen Spielern, in dem Zivilisten mit Fahrzeugen spawnen können       |
+| spawnDistancesResidents  | Array - Mindest- und Maximalabstand zu allen Spielern, in dem Zivilisen mit festem Wohnsitz spawnen können   |
 
 ## userEquipment
 In der Klasse *userEquipment* kann der Benutzer Ausrüstungsgegenstände für die Zivilisten festlegen. Das COOP Template liefert bereits eine Auswahl an Ausrüstung, abhängig vom Kartentyp, für die Zivilisten mit. Der Benutzer kann ihr hier eigene Gegenstände hinzufügen oder sie komplett ersetzen.
