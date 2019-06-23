@@ -23,7 +23,8 @@ Achtung: Die jeweils nächste Runde muss *immer* in der Zukunft liegen!
 ## weather
 Um das weather Array zu füllen, stellen wir in 3den ein gewünschtes Wetter ein und öffnen die Konsole (Strg + D). Dort führen wir `call grad_linearSD_fnc_getWeather` aus und kopieren uns das Ergebnis in unser Array, sodass es am Ende wie im Beispiel unten aussieht.
 
-Achtung: Es werden derzeit nur Bewölkung und Nebel übertragen. Von der Bewölkung ist gleichzeitig auch der Niederschlag abhängig.
+Achtung: Es werden derzeit nur Bewölkung und Nebel übertragen. Von der Bewölkung ist gleichzeitig auch der Niederschlag abhängig.  
+Achtung: Damit die `getWeather` Funktion funktioniert, muss die Mission einmal gestartet worden sein.
 
 ## Beispiel
 Sinnvoll ist diese Funktion in der [[userInit.sqf]].
