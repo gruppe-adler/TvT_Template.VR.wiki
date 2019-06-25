@@ -56,7 +56,7 @@ Die Rundenlänge beträgt eine halbe Stunde.
         [0.319941,[0.132027,0.014,0]]
     ];
 
-    [_firstActiveSectorID, _roundLength, _opforDirection, _dateAndTimeArray] call grad_linearSD_fnc_startLinearSD;
+    [_firstActiveSectorID, _roundLength, _opforDirection, _dateAndTimeArray, _weatherArray] call grad_linearSD_fnc_startLinearSD;
 
 },[],[10,0] select didJIP] call CBA_fnc_waitAndExecute;
 ```
