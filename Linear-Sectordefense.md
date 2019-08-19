@@ -19,6 +19,8 @@ Um den Spielmodus zu aktivieren benötigen wir die Funktion [[grad_linearSD_fnc_
 * [[Spielzone einschränken|Spielzone-einschraenken]]
 * [[Beispielmission|LinearSD-Beispielmission]]
 
+## Chatcommands
+* `#grad-linearSD lastRound` um das Spiel nach der aktuellen Runde zu beenden. Es gewinnt, wer am Ende die meisten Sektoren kontrolliert.
 
 ## Spielfeld Beispiel
 
