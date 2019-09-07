@@ -18,6 +18,7 @@ Um den Spielmodus zu aktivieren benötigen wir die Funktion [[grad_linearSD_fnc_
 * [[Statische Objekte hinzufügen|grad_linearSD_fnc_addFortifications]]
 * [[Spielzone einschränken|Spielzone-einschraenken]]
 * [[Beispielmission|LinearSD-Beispielmission]]
+* [Slotliste](https://raw.githubusercontent.com/gruppe-adler/TvT_Template.VR/master/slotlist_lsd.xml)
 
 ## Chatcommands
 * `#grad-linearSD lastRound` um das Spiel nach der aktuellen Runde zu beenden. Es gewinnt, wer am Ende die meisten Sektoren kontrolliert.
