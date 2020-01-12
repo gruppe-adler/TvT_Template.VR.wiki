@@ -15,6 +15,7 @@ Konfiguration
 * [[civSettings.hpp]]
 * [[garbageCollector.hpp]]
 * [[loadouts.hpp]]
+* [[customGear.hpp]]
 * [[missionInfo.hpp]]
 * [[missionsettings.hpp]]
 * [[respawnSettings.hpp]]
