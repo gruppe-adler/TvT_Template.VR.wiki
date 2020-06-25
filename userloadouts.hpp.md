@@ -10,7 +10,7 @@ Die vollständige Dokumentation mit allen Details zum Loadoutsystem gibt es unte
 Im Ordner *node_modules\grad-factions-tvt* finden wir die Datei *TEMPLATE.hpp*. Diese kopieren wir uns in den *USER* Ordner und benennen sie um zu *Polizei.hpp*. Diese Datei müssen wir jetzt in unsere *userloadouts.hpp* einbinden, indem wir schreiben:
 
 ```sqf
-#include "Polizei.hpp"`
+#include "Polizei.hpp"
 ```
 
 Für alle weiteren Loadouts wird genauso verfahren. Falls wir später zum Beispiel noch mehr Loadouts für Verbrecher erstellen wollen, würden wir die Datei *Verbrecher.hpp* einfach wie folgt einbinden:
