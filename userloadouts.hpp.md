@@ -24,7 +24,7 @@ Damit sind wir mit der *userloadouts.hpp* fertig, speichern und schließen sie, 
 
 
 ## Optionale Gegenstände
-Jetzt öffnen wir unsere *Police.hpp* Datei und legen zunächst die optionalen Gegenstände fest, die der Benutzer des Loadouts über die [loadouts.sqf](https://github.com/gruppe-adler/CO_Template.VR/wiki/loadouts.sqf#zusatzoptionen) auswählen kann. Die Einträge *CLASSNAME* müssen durch die Klassennamen der gewählten Gegenstände ersetzt werden. Festgelegt werden:
+Jetzt öffnen wir unsere *Police.hpp* Datei und legen zunächst die optionalen Gegenstände fest, die der Benutzer des Loadouts über die [loadouts.hpp](https://github.com/gruppe-adler/CO_Template.VR/wiki/loadouts.hpp#zusatzoptionen) auswählen kann. Die Einträge *CLASSNAME* müssen durch die Klassennamen der gewählten Gegenstände ersetzt werden. Festgelegt werden:
 
 |             |                  |
 |-------------|------------------|
@@ -46,7 +46,7 @@ Für Vanilla Nightvision würden wir also das Folgende schreiben:
 ```
 
 ## Loadoutkürzel
-In Zeile 25 verändern wir jetzt den Eintrag *LOADOUTNAME* zu einem Kürzel, das zu unserer Loadoutkategorie passt (z.B. Police). Dieser Name ist der, der in der [loadouts.sqf](https://github.com/gruppe-adler/CO_Template.VR/wiki/loadouts.sqf#parteien) von Benutzer ausgewählt wird.
+In Zeile 25 verändern wir jetzt den Eintrag *LOADOUTNAME* zu einem Kürzel, das zu unserer Loadoutkategorie passt (z.B. Police). Dieser Name ist der, der in der [loadouts.hpp](https://github.com/gruppe-adler/CO_Template.VR/wiki/loadouts.hpp#parteien) von Benutzer ausgewählt wird.
 
 ```sqf
 class Police {
